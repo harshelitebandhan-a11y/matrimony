@@ -1,0 +1,5 @@
+.hero { min-height: 260px; background: linear-gradient(135deg, #6c5ce7, #e85d9a); background-size: cover; background-position: center; display: flex; align-items: center; }
+.heroOverlay { background: rgba(0,0,0,0.4); width: 100%; padding: 3rem 2rem; color: #fff; text-align: center; }
+.heroOverlay h1 { font-size: clamp(1.8rem, 4vw, 3rem); }
+.heroOverlay p { opacity: 0.9; margin-top: 0.5rem; }
+.flag { display: inline-block; font-size: 0.85rem; background: rgba(255,255,255,0.2); padding: 0.2rem 0.8rem; border-radius: 50px; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 1px; }

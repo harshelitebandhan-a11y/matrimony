@@ -1,0 +1,7 @@
+.statsGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+.statCard { padding: 1.5rem; text-align: center; }
+.statIcon { font-size: 1.8rem; display: block; margin-bottom: 0.5rem; }
+.statValue { font-size: 2rem; font-weight: 800; }
+.statLabel { font-size: 0.82rem; color: var(--text-light); margin-top: 0.25rem; }
+.recentCard { padding: 1.5rem; }
+.recentTitle { font-size: 1.1rem; margin-bottom: 1rem; }

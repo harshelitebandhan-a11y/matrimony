@@ -1,0 +1,41 @@
+.page { background: var(--bg-alt); min-height: 80vh; padding: 2rem 1rem; display: flex; align-items: center; justify-content: center; }
+.card { background: #fff; border-radius: var(--radius); padding: 2.5rem; width: 100%; max-width: 700px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.title { font-size: 1.75rem; font-weight: 700; text-align: center; margin-bottom: 0.25rem; }
+.sub   { text-align: center; color: var(--text-light); margin-bottom: 1.75rem; font-size: 0.9rem; }
+.error { background: #fff0f0; color: #e53e3e; border: 1px solid #fed7d7; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1rem; font-size: 0.875rem; }
+.form  { display: flex; flex-direction: column; gap: 1rem; }
+.grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field { display: flex; flex-direction: column; gap: 0.4rem; }
+.field label { font-size: 0.875rem; font-weight: 600; color: #444; }
+.req   { color: #e85d9a; }
+.field input,
+.field select {
+  padding: 0.65rem 0.9rem;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s;
+  font-family: inherit;
+  background: #fff;
+}
+.field input:focus,
+.field select:focus { border-color: #e85d9a; }
+.btn {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #e85d9a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  width: 100%;
+}
+.btn:hover    { background: #d44d87; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.loginLink { text-align: center; margin-top: 1.25rem; font-size: 0.875rem; color: var(--text-light); }
+.loginLink a { color: #e85d9a; font-weight: 600; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }

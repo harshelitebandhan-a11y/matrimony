@@ -1,0 +1,286 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --pink: #ff2e8b;
+  --pink-soft: #ff6fb3;
+  --black: #111111;
+  --dark: #1a1a1a;
+  --light-gray: #f8f8f8;
+  --border: #eeeeee;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  position: relative;
+  padding: 100px 0;
+  background: linear-gradient(135deg, #fff 0%, #fff5fa 100%);
+  overflow: hidden;
+}
+
+.heroGlow {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255, 46, 139, 0.15), transparent 70%);
+  z-index: 0;
+}
+
+.heroGrid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.heroLeft {
+  max-width: 650px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #d89e9e;
+  color: black;
+  border-radius: 30px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.pink {
+  color: var(--pink);
+}
+
+.sub {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  padding: 12px 28px;
+  background: var(--pink);
+  color: #fff;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btnPrimary:hover {
+  background: var(--black);
+}
+
+.btnGhost {
+  padding: 12px 28px;
+  border: 2px solid var(--pink);
+  color: var(--pink);
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btnGhost:hover {
+  background: var(--pink);
+  color: #fff;
+}
+
+/* =========================
+   PAGE CONTENT
+========================= */
+
+.page {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.missionCard {
+  background: var(--light-gray);
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 80px;
+  border: 1px solid var(--border);
+}
+
+/* =========================
+   STATS
+========================= */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 100px;
+}
+
+.statCard {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid var(--border);
+  transition: 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.statNum {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--pink);
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  color: var(--black);
+  font-weight: 500;
+}
+
+.statBar {
+  width: 40px;
+  height: 3px;
+  background: var(--pink);
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+/* =========================
+   VISION SECTION
+========================= */
+
+.vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.h2 {
+  font-size: 32px;
+  color: var(--black);
+  margin-bottom: 20px;
+}
+
+.visionDesc {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.visionPoints {
+  margin-bottom: 30px;
+}
+
+.vp {
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: var(--black);
+}
+
+.vp span {
+  color: var(--pink);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* CTA buttons */
+.visionCtas {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   IMAGE FRAME
+========================= */
+
+.visionMedia {
+  display: flex;
+  justify-content: center;
+}
+
+.mediaFrame {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.mediaFrame img {
+  width: 100%;
+  display: block;
+  transition: 0.4s ease;
+}
+
+.mediaFrame img:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .vision {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .visionCtas {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 34px;
+  }
+
+  .hero {
+    padding: 80px 0;
+  }
+
+  .page {
+    padding: 80px 0;
+  }
+
+  .missionCard {
+    padding: 25px;
+  }
+}

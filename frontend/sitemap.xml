@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://sangamvivah.in/</loc>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://sangamvivah.in/about</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sangamvivah.in/contact</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://sangamvivah.in/blog</loc>
+    <priority>0.8</priority>
+  </url>
+
+    <url>
+    <loc>https://sangamvivah.in/blog</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Caste pages -->
+  <url><loc>https://sangamvivah.in/matrimony/agarwal</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/baniya</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/brahmin</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/gupta</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/iyer</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/jain</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/jat</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/jatav</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/kamma</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/kayastha</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/khandelwal</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/kshatriya</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/lingayat</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/naidu</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/nair</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/nambiar</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/rajput</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/reddy</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/sikh</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/sindhi</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/vaishya</loc><priority>0.9</priority></url>
+
+
+  <!-- Country pages -->
+  <url><loc>https://sangamvivah.in/matrimony/australia</loc><priority>0.9</priority></url>
+  <url><loc>http://sangamvivah.in/matrimony/canada</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/germany</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/kuwait</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/mauritius</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/qatar</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/singapore</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/uae</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/uk</loc><priority>0.9</priority></url>
+  <url><loc>https://sangamvivah.in/matrimony/usa</loc><priority>0.9</priority></url>
+</urlset>

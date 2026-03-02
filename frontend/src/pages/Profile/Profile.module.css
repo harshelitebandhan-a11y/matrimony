@@ -1,0 +1,136 @@
+.page { background: var(--bg-alt); min-height: 80vh; padding: 2rem 1rem; }
+.container { max-width: 900px; margin: 0 auto; }
+.loading { text-align: center; padding: 4rem; color: var(--text-light); }
+
+/* Profile card */
+.profileCard {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.avatarSection { display: flex; align-items: center; gap: 1.5rem; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; }
+.avatarFallback {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: linear-gradient(135deg, #e85d9a, #6c5ce7);
+  color: #fff; font-size: 1.75rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.userInfo h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+.age      { color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.15rem; }
+.location { color: var(--text-light); font-size: 0.9rem; }
+.editBtn {
+  padding: 0.5rem 1.25rem; background: #e85d9a; color: #fff;
+  border-radius: 6px; font-weight: 600; font-size: 0.9rem;
+  text-decoration: none; transition: background 0.15s;
+}
+.editBtn:hover { background: #d44d87; }
+
+/* Details grid */
+.detailsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.fullWidth { grid-column: 1 / -1; }
+
+.section {
+  background: #fff; border-radius: var(--radius);
+  padding: 1.5rem; box-shadow: var(--shadow);
+}
+.section h2 { font-size: 1rem; font-weight: 700; margin-bottom: 1.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid #e85d9a; display: inline-block; }
+
+.fields { display: flex; flex-direction: column; gap: 0.75rem; }
+.field  { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid #f5f5f5; }
+.field:last-child { border-bottom: none; }
+.label { font-size: 0.82rem; color: var(--text-light); font-weight: 500; }
+.value { font-size: 0.9rem; font-weight: 600; color: var(--text); text-align: right; }
+.bio   { color: var(--text-light); line-height: 1.7; font-size: 0.95rem; }
+
+/* Incomplete warning */
+.incomplete {
+  display: flex; align-items: center; gap: 0.75rem;
+  background: #fff8e1; border: 1px solid #ffd54f; border-radius: var(--radius);
+  padding: 1rem 1.25rem; margin-top: 1.5rem; font-size: 0.9rem;
+}
+.incomplete a { color: #e85d9a; font-weight: 600; }
+
+/* Edit form */
+.editHeader { margin-bottom: 1.5rem; }
+.editHeader h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+.editHeader p  { color: var(--text-light); }
+
+.success  { background: #f0fff4; color: #276749; border: 1px solid #9ae6b4; border-radius: 6px; padding: 0.75rem 1rem; margin-bottom: 1rem; }
+.errorMsg { background: #fff0f0; color: #e53e3e; border: 1px solid #fed7d7; border-radius: 6px; padding: 0.75rem 1rem; margin-bottom: 1rem; }
+
+.editForm { background: #fff; border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow); }
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.25rem; }
+
+.formGroup { display: flex; flex-direction: column; gap: 0.4rem; }
+.formGroup label { font-size: 0.875rem; font-weight: 600; color: #444; }
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  padding: 0.65rem 0.9rem; border: 1.5px solid var(--border);
+  border-radius: 6px; font-size: 0.95rem; outline: none;
+  transition: border-color 0.15s; font-family: inherit;
+}
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus { border-color: #e85d9a; }
+.formGroup textarea { resize: vertical; }
+
+.formActions { display: flex; gap: 1rem; justify-content: flex-end; margin-top: 1.5rem; }
+.cancelBtn {
+  padding: 0.65rem 1.5rem; border: 1.5px solid var(--border);
+  border-radius: 6px; background: #fff; font-weight: 600;
+  cursor: pointer; font-size: 0.9rem; transition: all 0.15s;
+}
+.cancelBtn:hover { background: var(--bg-alt); }
+.saveBtn {
+  padding: 0.65rem 1.75rem; background: #e85d9a; color: #fff;
+  border: none; border-radius: 6px; font-weight: 600;
+  cursor: pointer; font-size: 0.9rem; transition: background 0.15s;
+}
+.saveBtn:hover    { background: #d44d87; }
+.saveBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* User menu in header */
+.userMenu    { position: relative; }
+.avatarBtn   { display: flex; align-items: center; gap: 0.5rem; background: none; border: none; cursor: pointer; padding: 0.3rem 0.5rem; border-radius: 6px; transition: background 0.15s; }
+.avatarBtn:hover { background: #fdf0f6; }
+.avatar      { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #e85d9a, #6c5ce7); color: #fff; font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.userName    { font-size: 0.9rem; font-weight: 600; color: #333; }
+
+.userDropdown {
+  display: none; position: absolute; top: calc(100% + 10px); right: 0;
+  background: #fff; border: 1px solid #eee; border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12); min-width: 200px; z-index: 9999; overflow: hidden;
+}
+.userDropdownOpen { display: block !important; }
+
+.userInfo { padding: 1rem; background: #fafafa; }
+.userInfoName  { display: block; font-weight: 700; font-size: 0.9rem; color: #333; }
+.userInfoEmail { display: block; font-size: 0.78rem; color: #999; margin-top: 0.15rem; }
+.userDivider   { height: 1px; background: #eee; }
+.userLink {
+  display: block; padding: 0.6rem 1rem; font-size: 0.875rem;
+  color: #444; text-decoration: none; transition: background 0.15s;
+}
+.userLink:hover { background: #fdf0f6; color: #e85d9a; }
+.logoutBtn {
+  display: block; width: 100%; text-align: left; padding: 0.6rem 1rem;
+  font-size: 0.875rem; color: #e53e3e; background: none; border: none;
+  cursor: pointer; transition: background 0.15s;
+}
+.logoutBtn:hover { background: #fff0f0; }
+
+@media (max-width: 768px) {
+  .detailsGrid { grid-template-columns: 1fr; }
+  .formGrid    { grid-template-columns: 1fr; }
+  .profileCard { flex-direction: column; align-items: flex-start; }
+}
